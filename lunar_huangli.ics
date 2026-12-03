@@ -14670,7 +14670,7 @@ DESCRIPTION:📅 农历日期：丙午(马)年 己亥(猪)月 己酉(鸡)
  、鸣吠\n⚠️ 凶神宜忌：灾煞、天火、五离、朱雀
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历十月廿四 | 🌧️13~20°C
+SUMMARY:农历十月廿四
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 UID:lunar-huangli-20261202@github.com
@@ -14688,11 +14688,10 @@ DESCRIPTION:📅 农历日期：丙午(马)年 己亥(猪)月 庚戌(狗)
  沙，开门放水加官职，房房子孙见田加，婚姻许遁遭刑
  克，男女朝开幕落花。\n\n✨ 吉神宜趋：天德合、月空、
  天恩、益后、金匮\n⚠️ 凶神宜忌：月煞、月虚、血支
- 、五虚\n\n🌤️ 丽水天气：小毛毛雨  13~20°C\n🌧️ 降雨
- 概率：91%\n💨 风向风速：北偏西风 8 km/h
+ 、五虚
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历十月廿五 · 世界残疾人日 | 🌧️14~25°C
+SUMMARY:农历十月廿五 · 世界残疾人日
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 UID:lunar-huangli-20261203@github.com
@@ -14709,12 +14708,10 @@ DESCRIPTION:📅 农历日期：丙午(马)年 己亥(猪)月 辛亥(猪)
  防惊卒死，狂颠风疾入黄泉，开门放水招财帛，牛马猪
  羊旺莫言，贵人田塘来入宅，儿孙兴旺有余钱。\n\n✨ 吉
  神宜趋：天恩、王日、续世、宝光\n⚠️ 凶神宜忌：月
- 建、小时、土府、月刑、九坎、九焦、血忌、重日\n\n🌤
- ️ 丽水天气：中毛毛雨  14~25°C\n🌧️ 降雨概率：51%\n
- 💨 风向风速：南偏东风 8 km/h
+ 建、小时、土府、月刑、九坎、九焦、血忌、重日
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历十月廿六 | ☁️14~24°C
+SUMMARY:农历十月廿六 | ☁️16~24°C
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 UID:lunar-huangli-20261204@github.com
@@ -14735,11 +14732,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 己亥(猪)月 壬子(鼠)
  扶双女泪汪汪。\n\n✨ 吉神宜趋：天恩、官日、天马、吉
  期、要安、鸣吠对\n⚠️ 凶神宜忌：大时、大败、咸池
  、四忌、六蛇、复日、白虎、岁薄\n\n🌤️ 丽水天气：
- 阴  14~24°C\n🌧️ 降雨概率：8%\n💨 风向风速：东风 12 km
+ 阴  16~24°C\n🌧️ 降雨概率：9%\n💨 风向风速：东风 12 km
  /h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历十月廿七 | ☀️14~26°C
+SUMMARY:农历十月廿七 | ☀️15~27°C
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 UID:lunar-huangli-20261205@github.com
@@ -14758,11 +14755,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 己亥(猪)月 癸丑(牛)
  有棒刑宜谨慎，妇人随客走盘桓。\n\n✨ 吉神宜趋：天恩
  、守日、天巫、福德、玉宇、玉堂\n⚠️ 凶神宜忌：月
  厌、地火、九空、大煞、归忌、八专、触水龙、了戾、
- 阴错\n\n🌤️ 丽水天气：雾  14~26°C\n🌧️ 降雨概率：4%
- \n💨 风向风速：北风 8 km/h
+ 阴错\n\n🌤️ 丽水天气：雾  15~27°C\n🌧️ 降雨概率：10%
+ \n💨 风向风速：北风 13 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历十月廿八 | ☀️17~29°C
+SUMMARY:农历十月廿八 | ☀️18~29°C
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 UID:lunar-huangli-20261206@github.com
@@ -14782,11 +14779,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 己亥(猪)月 甲寅(虎)
  殊难度，放水开门天命伤。\n\n✨ 吉神宜趋：月德、四相
  、时德、相日、六合、五富、金堂、五合、鸣吠对\n⚠️
   凶神宜忌：河魁、死神、游祸、五虚、八风、八专、天
- 牢\n\n🌤️ 丽水天气：雾  17~29°C\n🌧️ 降雨概率：18%\n
- 💨 风向风速：东北风 8 km/h
+ 牢\n\n🌤️ 丽水天气：雾  18~29°C\n🌧️ 降雨概率：26%\n
+ 💨 风向风速：北偏东风 10 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历十月廿九 · 大雪 | 🌧️20~32°C
+SUMMARY:农历十月廿九 · 大雪 | 🌧️19~32°C
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 UID:lunar-huangli-20261207@github.com
@@ -14804,11 +14801,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 乙卯(兔)
  田蚕人满仓库满，百般顺意自安然。\n\n✨ 吉神宜趋：四
  相、民日、五合、玉堂、鸣吠对\n⚠️ 凶神宜忌：天罡
  、死神、月刑、天吏、致死、天贼\n\n🌤️ 丽水天气：
- 小毛毛雨  20~32°C\n🌧️ 降雨概率：31%\n💨 风向风速：
- 北风 8 km/h
+ 小毛毛雨  19~32°C\n🌧️ 降雨概率：25%\n💨 风向风速：
+ 北偏西风 10 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历十月三十 | 🌧️15~23°C
+SUMMARY:农历十月三十 | ☀️14~20°C
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 UID:lunar-huangli-20261208@github.com
@@ -14826,11 +14823,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 丙辰(龙)
  乡，婚姻此日不宜利，归家定是不相当，开门放水家须
  破，少女恋花贪外郎。\n\n✨ 吉神宜趋：月空、三合、临
  日、时阴、天仓、圣心\n⚠️ 凶神宜忌：死气、天牢\n\n
- 🌤️ 丽水天气：小阵雨  15~23°C\n🌧️ 降雨概率：73%\n
- 💨 风向风速：北偏东风 9 km/h
+ 🌤️ 丽水天气：雷暴  14~20°C\n🌧️ 降雨概率：77%\n💨 
+ 风向风速：北风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初一 | 🌧️11~18°C
+SUMMARY:农历冬月初一 | 🌧️10~15°C
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 UID:lunar-huangli-20261209@github.com
@@ -14847,11 +14844,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 丁巳(蛇)
  自昌隆，埋葬文昌来照助，宅舍安宁不见凶，更有为官
  沾帝宠，婚姻龙子入龙宫。\n\n✨ 吉神宜趋：月德合、五
  富、不将、益后\n⚠️ 凶神宜忌：劫煞、小耗、四废、
- 重日、元武\n\n🌤️ 丽水天气：小阵雨  11~18°C\n🌧️ 降
- 雨概率：84%\n💨 风向风速：北偏东风 9 km/h
+ 重日、元武\n\n🌤️ 丽水天气：中阵雨  10~15°C\n🌧️ 降
+ 雨概率：78%\n💨 风向风速：北风 9 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初二 | 🌧️10~13°C
+SUMMARY:农历冬月初二 | 🌧️9~13°C
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 UID:lunar-huangli-20261210@github.com
@@ -14869,11 +14866,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 戊午(马)
  坟基地，堂前立见主人凶。\n\n✨ 吉神宜趋：阳德、六仪
  、续世、解神、司命\n⚠️ 凶神宜忌：月破、大耗、灾
  煞、天火、厌对、招摇、五虚、血忌\n\n🌤️ 丽水天气
- ：小毛毛雨  10~13°C\n🌧️ 降雨概率：45%\n💨 风向风速
- ：北偏东风 7 km/h
+ ：小毛毛雨  9~13°C\n🌧️ 降雨概率：41%\n💨 风向风速：
+ 北偏东风 8 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初三 | 🌧️9~20°C
+SUMMARY:农历冬月初三 | 🌧️9~11°C
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 UID:lunar-huangli-20261211@github.com
@@ -14891,11 +14888,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 己未(羊)
  失职，接运定是虎狼伤，嫁娶婚姻用此日，儿孙新妇守
  空房，埋葬若还用此日，当时害祸主重伤。\n\n✨ 吉神宜
  趋：要安\n⚠️ 凶神宜忌：月煞、月虚、月害、四击、
- 八专、勾陈\n\n🌤️ 丽水天气：小毛毛雨  9~20°C\n🌧️ 
- 降雨概率：53%\n💨 风向风速：北风 7 km/h
+ 八专、勾陈\n\n🌤️ 丽水天气：小阵雨  9~11°C\n🌧️ 降
+ 雨概率：53%\n💨 风向风速：北偏西风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初四 | 🌧️13~16°C
+SUMMARY:农历冬月初四 | 🌧️8~15°C
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 UID:lunar-huangli-20261212@github.com
@@ -14913,11 +14910,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 庚申(猴)
  更生聋哑子孙穷。\n\n✨ 吉神宜趋：母仓、三合、天喜、
  天医、玉宇、除神、青龙、鸣吠\n⚠️ 凶神宜忌：九坎
  、九焦、土符、大煞、五离、八专\n\n🌤️ 丽水天气：
- 中毛毛雨  13~16°C\n🌧️ 降雨概率：45%\n💨 风向风速：
- 西北风 4 km/h
+ 小阵雨  8~15°C\n🌧️ 降雨概率：53%\n💨 风向风速：北偏
+ 西风 7 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初五 | 🌧️13~16°C
+SUMMARY:农历冬月初五 | 🌧️8~14°C
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 UID:lunar-huangli-20261213@github.com
@@ -14936,11 +14933,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 辛酉(鸡)
  官进职拜君王，嫁娶嫦娥至月殿，三年抱子至朝堂。\n\n
  ✨ 吉神宜趋：母仓、金堂、除神、明堂、鸣吠\n⚠️ 凶
  神宜忌：河魁、大时、大败、咸池、四耗、地囊、五离\n
- \n🌤️ 丽水天气：中毛毛雨  13~16°C\n🌧️ 降雨概率：44
- %\n💨 风向风速：北偏东风 9 km/h
+ \n🌤️ 丽水天气：小毛毛雨  8~14°C\n🌧️ 降雨概率：53%
+ \n💨 风向风速：北风 11 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初六 | 🌧️11~15°C
+SUMMARY:农历冬月初六 | 🌧️7~10°C
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 UID:lunar-huangli-20261214@github.com
@@ -14959,11 +14956,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 壬戌(狗)
  是用此日，子死儿亡泪满胸，三年之内连遭祸，事事教
  君没始终。\n\n✨ 吉神宜趋：月德、时阳、生气\n⚠️ 凶
  神宜忌：五虚、九空、往亡、天刑\n\n🌤️ 丽水天气：
- 小阵雨  11~15°C\n🌧️ 降雨概率：57%\n💨 风向风速：北
- 风 9 km/h
+ 小毛毛雨  7~10°C\n🌧️ 降雨概率：47%\n💨 风向风速：北
+ 风 11 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初七 | 🌧️8~12°C
+SUMMARY:农历冬月初七 | 🌧️7~10°C
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 UID:lunar-huangli-20261215@github.com
@@ -14981,11 +14978,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 癸亥(猪)
  贵子孙，埋葬若能依此日，男清女正子孙兴，开门放水
  招田宅，代代公侯远播名。\n\n✨ 吉神宜趋：王日\n⚠️ 
  凶神宜忌：游祸、血支、四穷、六蛇、复日、重日、朱
- 雀\n\n🌤️ 丽水天气：中毛毛雨  8~12°C\n🌧️ 降雨概率
- ：41%\n💨 风向风速：北偏西风 6 km/h
+ 雀\n\n🌤️ 丽水天气：小毛毛雨  7~10°C\n🌧️ 降雨概率
+ ：44%\n💨 风向风速：北风 5 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初八 | ☁️7~14°C
+SUMMARY:农历冬月初八 | 🌧️10~13°C
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 UID:lunar-huangli-20261216@github.com
@@ -15003,11 +15000,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 甲子(鼠)
  水招田宅，箧满金银谷满仓，福荫高官加禄位，六亲丰
  禄乐安康。\n\n✨ 吉神宜趋：天恩、天赦、月恩、四相、
  官日、敬安、金匮\n⚠️ 凶神宜忌：月建、小时、土府
- 、月厌、地火\n\n🌤️ 丽水天气：阴  7~14°C\n🌧️ 降雨
- 概率：45%\n💨 风向风速：北风 10 km/h
+ 、月厌、地火\n\n🌤️ 丽水天气：中毛毛雨  10~13°C\n🌧
+ ️ 降雨概率：45%\n💨 风向风速：北风 4 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初九 | 🌧️8~15°C
+SUMMARY:农历冬月初九 | 🌧️9~12°C
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 UID:lunar-huangli-20261217@github.com
@@ -15027,11 +15024,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 乙丑(牛)
  主和谐，遇此吉宿来照护，时支福庆永无灾。\n\n✨ 吉神
  宜趋：天恩、四相、阴德、守日、吉期、六合、普护、
  宝光\n⚠️ 凶神宜忌：三丧、鬼哭\n\n🌤️ 丽水天气：
- 中毛毛雨  8~15°C\n🌧️ 降雨概率：45%\n💨 风向风速：北
- 偏西风 6 km/h
+ 中毛毛雨  9~12°C\n🌧️ 降雨概率：51%\n💨 风向风速：北
+ 偏西风 7 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月初十
+SUMMARY:农历冬月初十 | 🌧️6~10°C
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 UID:lunar-huangli-20261218@github.com
@@ -15052,10 +15049,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 丙寅(虎)
  渐无之，若是开门并放水，牛猪羊马亦伤悲。\n\n✨ 吉神
  宜趋：月空、天恩、时德、相日、驿马、天后、天马、
  天巫、福德、福生、五合、鸣吠对\n⚠️ 凶神宜忌：五
- 虚、归忌、白虎
+ 虚、归忌、白虎\n\n🌤️ 丽水天气：中毛毛雨  6~10°C\n
+ 🌧️ 降雨概率：53%\n💨 风向风速：北偏西风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月十一
+SUMMARY:农历冬月十一 | ☀️0~0°C
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 UID:lunar-huangli-20261219@github.com
@@ -15072,7 +15070,9 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 丁卯(兔)
  ，颠邪疾病主瘟惶，为事遭官财失散，泻利留连不可当
  ，开门放水用此日，全家财散主离乡。\n\n✨ 吉神宜趋：
  月德合、天恩、民日、不将、五合、玉堂、鸣吠对\n⚠️
-  凶神宜忌：天罡、死神、致死、天贼
+  凶神宜忌：天罡、死神、致死、天贼\n\n🌤️ 丽水天气
+ ：晴  0~0°C\n🌧️ 降雨概率：42%\n💨 风向风速：北风 0 k
+ m/h
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:农历冬月十二
