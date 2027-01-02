@@ -7711,7 +7711,7 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 辛巳(蛇)
  ️ 凶神宜忌：劫煞、小耗、重日、元武
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月廿六
+SUMMARY:农历冬月廿六 | ☀️-1~13°C
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 UID:lunar-huangli-20270103@github.com
@@ -7729,10 +7729,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 壬午(马)
  子九曲殊难度，放水开门天命伤。\n\n✨ 吉神宜趋：月德
  、天恩、阳德、六仪、续世、解神、司命、鸣吠\n⚠️ 
  凶神宜忌：月破、大耗、灾煞、天火、厌对、招摇、五
- 虚、血忌
+ 虚、血忌\n\n🌤️ 丽水天气：基本晴  -1~13°C\n🌧️ 降雨
+ 概率：0%\n💨 风向风速：东偏南风 3 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月廿七
+SUMMARY:农历冬月廿七 | ☁️1~16°C
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 UID:lunar-huangli-20270104@github.com
@@ -7750,10 +7751,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 庚子(鼠)月 癸未(羊)
  前，开门放水招财帛，婚姻和合福绵绵，田蚕人满仓库
  满，百般顺意自安然。\n\n✨ 吉神宜趋：天恩、要安\n⚠
  ️ 凶神宜忌：月煞、月虚、月害、四击、复日、触水龙
- 、勾陈
+ 、勾陈\n\n🌤️ 丽水天气：阴  1~16°C\n🌧️ 降雨概率：0
+ %\n💨 风向风速：北偏东风 7 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月廿八 · 小寒
+SUMMARY:农历冬月廿八 · 小寒 | ☁️5~10°C
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 UID:lunar-huangli-20270105@github.com
@@ -7772,10 +7774,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 甲申(猴)
  不宜利，归家定是不相当，开门放水家须破，少女恋花
  贪外郎。\n\n✨ 吉神宜趋：月空、母仓、四相、阳德、五
  富、生气、除神、司命、鸣吠\n⚠️ 凶神宜忌：游祸、
- 五离
+ 五离\n\n🌤️ 丽水天气：阴  5~10°C\n🌧️ 降雨概率：6%\n
+ 💨 风向风速：东北风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月廿九
+SUMMARY:农历冬月廿九 | ☁️0~13°C
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 UID:lunar-huangli-20270106@github.com
@@ -7792,10 +7795,12 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 乙酉(鸡)
  自昌隆，埋葬文昌来照助，宅舍安宁不见凶，更有为官
  沾帝宠，婚姻龙子入龙宫。\n\n✨ 吉神宜趋：天德合、月
  德合、母仓、四相、三合、临日、天喜、天医、除神、
- 鸣吠\n⚠️ 凶神宜忌：大煞、五离、勾陈
+ 鸣吠\n⚠️ 凶神宜忌：大煞、五离、勾陈\n\n🌤️ 丽水
+ 天气：阴  0~13°C\n🌧️ 降雨概率：4%\n💨 风向风速：北
+ 风 12 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历冬月三十
+SUMMARY:农历冬月三十 | ☁️-3~6°C
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 UID:lunar-huangli-20270107@github.com
@@ -7810,10 +7815,12 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 丙戌(狗)
  ：角星造作主荣昌，外进田财及女郎，嫁娶婚姻出贵子
  ，文人及第见君王，惟有埋葬不可用，三年之后主瘟疫
  ，起工修筑坟基地，堂前立见主人凶。\n\n✨ 吉神宜趋：
- 圣心、青龙\n⚠️ 凶神宜忌：天罡、月刑、五虚
+ 圣心、青龙\n⚠️ 凶神宜忌：天罡、月刑、五虚\n\n🌤️
+  丽水天气：阴  -3~6°C\n🌧️ 降雨概率：0%\n💨 风向风速
+ ：北偏东风 10 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初一
+SUMMARY:农历腊月初一 | ☀️-4~11°C
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 UID:lunar-huangli-20270108@github.com
@@ -7832,10 +7839,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 丁亥(猪)
  虎狼伤，嫁娶婚姻用此日，儿孙新妇守空房，埋葬若还
  用此日，当时害祸主重伤。\n\n✨ 吉神宜趋：阴德、王日
  、驿马、天后、时阴、生气、益后、明堂\n⚠️ 凶神宜
- 忌：月厌、地火、重日
+ 忌：月厌、地火、重日\n\n🌤️ 丽水天气：基本晴  -4~11
+ °C\n🌧️ 降雨概率：0%\n💨 风向风速：东偏北风 5 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初二
+SUMMARY:农历腊月初二 | ☁️-2~16°C
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 UID:lunar-huangli-20270109@github.com
@@ -7853,10 +7861,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 戊子(鼠)
  重，若是婚姻离别散，夜招浪子入房中，行船必定遭沉
  没，更生聋哑子孙穷。\n\n✨ 吉神宜趋：官日、六合、续
  世\n⚠️ 凶神宜忌：天吏、致死、血支、土符、归忌、
- 血忌、天刑、逐阵
+ 血忌、天刑、逐阵\n\n🌤️ 丽水天气：阴  -2~16°C\n🌧️ 
+ 降雨概率：0%\n💨 风向风速：北风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初三
+SUMMARY:农历腊月初三 | ☀️4~20°C
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 UID:lunar-huangli-20270110@github.com
@@ -7873,10 +7882,12 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 己丑(牛)
  ，更招外处田庄宅，荣华富贵福禄康，埋葬若然用此日
  ，高官进职拜君王，嫁娶嫦娥至月殿，三年抱子至朝堂
  。\n\n✨ 吉神宜趋：守日、不将、要安\n⚠️ 凶神宜忌：
- 月建、小时、土府、往亡、复日、朱雀
+ 月建、小时、土府、往亡、复日、朱雀\n\n🌤️ 丽水天
+ 气：雾  4~20°C\n🌧️ 降雨概率：16%\n💨 风向风速：北风
+  7 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初四
+SUMMARY:农历腊月初四 | 🌧️10~20°C
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 UID:lunar-huangli-20270111@github.com
@@ -7895,10 +7906,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 庚寅(虎)
  子死儿亡泪满胸，三年之内连遭祸，事事教君没始终。\n
  \n✨ 吉神宜趋：天德、月德、时德、相日、吉期、不将
  、玉宇、五合、金匮\n⚠️ 凶神宜忌：劫煞、天贼、五
- 虚
+ 虚\n\n🌤️ 丽水天气：中毛毛雨  10~20°C\n🌧️ 降雨概率
+ ：46%\n💨 风向风速：东北风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初五
+SUMMARY:农历腊月初五 | ☁️9~16°C
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 UID:lunar-huangli-20270112@github.com
@@ -7916,10 +7928,12 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 辛卯(兔)
  家宅，和合婚姻贵子孙，埋葬若能依此日，男清女正子
  孙兴，开门放水招田宅，代代公侯远播名。\n\n✨ 吉神宜
  趋：月恩、民日、天巫、福德、天仓、不将、金堂、五
- 合、宝光、鸣吠对\n⚠️ 凶神宜忌：灾煞、天火
+ 合、宝光、鸣吠对\n⚠️ 凶神宜忌：灾煞、天火\n\n🌤️
+  丽水天气：阴  9~16°C\n🌧️ 降雨概率：24%\n💨 风向风
+ 速：东偏北风 11 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初六
+SUMMARY:农历腊月初六 | ☁️8~23°C
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 UID:lunar-huangli-20270113@github.com
@@ -7935,10 +7949,12 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 壬辰(龙)
  箕星造作主高强，岁岁年年大吉昌，埋葬修坟大吉利，
  田蚕牛马遍山岗，开门放水招田宅，箧满金银谷满仓，
  福荫高官加禄位，六亲丰禄乐安康。\n\n✨ 吉神宜趋：天
- 马\n⚠️ 凶神宜忌：河魁、死神、月煞、月虚、白虎
+ 马\n⚠️ 凶神宜忌：河魁、死神、月煞、月虚、白虎\n\n
+ 🌤️ 丽水天气：阴  8~23°C\n🌧️ 降雨概率：24%\n💨 风
+ 向风速：东偏北风 10 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初七
+SUMMARY:农历腊月初七 | 🌧️10~20°C
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 UID:lunar-huangli-20270114@github.com
@@ -7957,10 +7973,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 癸巳(蛇)
  贵富来，开门放水招牛马，旺蚕男女主和谐，遇此吉宿
  来照护，时支福庆永无灾。\n\n✨ 吉神宜趋：三合、阴德
  、六仪、玉堂\n⚠️ 凶神宜忌：厌对、招摇、死气、九
- 坎、九焦、重日
+ 坎、九焦、重日\n\n🌤️ 丽水天气：小阵雨  10~20°C\n🌧
+ ️ 降雨概率：29%\n💨 风向风速：东北风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初八 · 腊八节
+SUMMARY:农历腊月初八 · 腊八节 | 🌧️9~11°C
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 UID:lunar-huangli-20270115@github.com
@@ -7979,10 +7996,12 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 甲午(马)
  田蚕不利主人衰，嫁娶婚姻皆自损，金银财谷渐无之，
  若是开门并放水，牛猪羊马亦伤悲。\n\n✨ 吉神宜趋：月
  空、四相、敬安、解神、鸣吠\n⚠️ 凶神宜忌：月害、
- 大时、大败、咸池、小耗、五虚、天牢
+ 大时、大败、咸池、小耗、五虚、天牢\n\n🌤️ 丽水天
+ 气：小毛毛雨  9~11°C\n🌧️ 降雨概率：25%\n💨 风向风速
+ ：北偏东风 6 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初九
+SUMMARY:农历腊月初九 | 🌧️9~12°C
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 UID:lunar-huangli-20270116@github.com
@@ -7998,10 +8017,12 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 乙未(羊)
  狼，埋葬生灾逢鬼怪，颠邪疾病主瘟惶，为事遭官财失
  散，泻利留连不可当，开门放水用此日，全家财散主离
  乡。\n\n✨ 吉神宜趋：天德合、月德合、四相、普护\n⚠
- ️ 凶神宜忌：月破、大耗、四击、九空、元武
+ ️ 凶神宜忌：月破、大耗、四击、九空、元武\n\n🌤️ 
+ 丽水天气：中毛毛雨  9~12°C\n🌧️ 降雨概率：27%\n💨 风
+ 向风速：北风 11 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月初十
+SUMMARY:农历腊月初十 | 🌧️1~11°C
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 UID:lunar-huangli-20270117@github.com
@@ -8021,10 +8042,11 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 丙申(猴)
  床，开门放水遭灾祸，虎咬蛇伤又卒亡，三三五五连年
  病，家破人亡不可当。\n\n✨ 吉神宜趋：母仓、阳德、五
  富、福生、除神、司命、鸣吠\n⚠️ 凶神宜忌：游祸、
- 五离
+ 五离\n\n🌤️ 丽水天气：中毛毛雨  1~11°C\n🌧️ 降雨概
+ 率：34%\n💨 风向风速：东北风 8 km/h
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:农历腊月十一
+SUMMARY:农历腊月十一 | ☀️0~0°C
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 UID:lunar-huangli-20270118@github.com
@@ -8041,7 +8063,9 @@ DESCRIPTION:📅 农历日期：丙午(马)年 辛丑(牛)月 丁酉(鸡)
  三年孩子遭水厄，后生出外永不还，埋葬若还逢此日，
  周年百日取高堂，三年两载一悲伤，开门放水到官堂。\n
  \n✨ 吉神宜趋：母仓、三合、临日、天喜、天医、除神
- 、鸣吠\n⚠️ 凶神宜忌：大煞、五离、勾陈
+ 、鸣吠\n⚠️ 凶神宜忌：大煞、五离、勾陈\n\n🌤️ 丽
+ 水天气：晴  0~0°C\n🌧️ 降雨概率：39%\n💨 风向风速：
+ 北风 0 km/h
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:农历腊月十二
